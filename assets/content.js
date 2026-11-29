@@ -150,7 +150,7 @@ window.SITE = {
         }
       ],
       repos: [
-        { name: "KDT_ORCA", url: "https://github.com/Minchan6847/KDT_ORCA", private: true }
+        { name: "KDT_ORCA", url: "https://github.com/Minchan6847/KDT_ORCA", private: false }
       ]
     },
 
@@ -220,7 +220,7 @@ window.SITE = {
         }
       ],
       repos: [
-        { name: "KDT_CISC", url: "https://github.com/Minchan6847/KDT_CISC", private: true }
+        { name: "KDT_CISC", url: "https://github.com/Minchan6847/KDT_CISC", private: false }
       ]
     },
 
@@ -291,8 +291,9 @@ window.SITE = {
         }
       ],
       repos: [
-        { name: "KDT_CISC / cisc_orchestrator", url: "https://github.com/Minchan6847/KDT_CISC/tree/main/cisc_orchestrator", private: true },
-        { name: "KDT_ORCA / orca_orchestrator", url: "https://github.com/Minchan6847/KDT_ORCA/tree/main/orca_orchestrator", private: true }
+        { name: "eda-flow-orchestrator", url: "https://github.com/Minchan6847/eda-flow-orchestrator", private: false },
+        { name: "KDT_CISC / cisc_orchestrator", url: "https://github.com/Minchan6847/KDT_CISC/tree/main/cisc_orchestrator", private: false },
+        { name: "KDT_ORCA / orca_orchestrator", url: "https://github.com/Minchan6847/KDT_ORCA/tree/main/orca_orchestrator", private: false }
       ]
     },
 
